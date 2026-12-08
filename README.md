@@ -1,14 +1,17 @@
-### ipc0mp
-Security Researcher with BSc. in Computer Engineering (YTU)
+### Hello, I'm ipc0mp.
 
-Focused on low-level systems security, reverse engineering, and vulnerability research
+A Security Researcher with a BSc. in Computer Engineering from Yildiz Technical University
 
-#### Public Repositories
-- **[L4FlowMonitor](https://github.com/ipc0mp/L4FlowMonitor)** — Layer-4 network traffic monitor in C with per-protocol flow/packet threshold alerting and a real-time CLI dashboard.
-- **[BLM4900-Tasks](https://github.com/ipc0mp/BLM4900-Tasks)** — My solutions to the tasks given by the lecturer of advanced network programming subject
-- **[BLM3120TermProject](https://github.com/ipc0mp/BLM3120TermProject)** - Information Retrieval and Search Engines Term Project
+I mostly focus on low-level systems security, reverse engineering, and vulnerability research.
 
-**Contact:** ipc0mp@proton.me · [Blog](https://ipc0mp.github.io)
+Lately, I've been getting into IL2CPP internals and game hacking.
+
+#### Public Repositories (so far)
+- **[L4FlowMonitor](https://github.com/ipc0mp/L4FlowMonitor)** - Layer-4 network traffic monitor in C with per-protocol in-window flow and in-flow packet count thresholds that renders a CLI dashboard and displays real time alerts and statistics
+- **[BLM4900-Tasks](https://github.com/ipc0mp/BLM4900-Tasks)** - Solutions to advanced network programming coursework tasks in C
+- **[BLM3120-TermProject](https://github.com/ipc0mp/BLM3120TermProject)** - Information retrieval and search engines term project in Python with Gradio GUI, about building and evaluating different kinds of classifiers (Decision Tree, Class Association Rules, Naive Bayesian) on boolean churn datasets; visualizing performance differences using graphs and rendering decision trees with Graphviz diagrams
+
+**Contact:** ipc0mp@proton.me · [Website](https://ipc0mp.github.io)
 
 <!--
 **ipc0mp/ipc0mp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
