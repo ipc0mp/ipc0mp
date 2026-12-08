@@ -1,4 +1,14 @@
-## Hi there 👋
+### ipc0mp
+Security Researcher with BSc. in Computer Engineering (YTU)
+
+Focused on low-level systems security, reverse engineering, and vulnerability research
+
+#### Public Repositories
+- **[L4FlowMonitor](https://github.com/ipc0mp/L4FlowMonitor)** — Layer-4 network traffic monitor in C with per-protocol flow/packet threshold alerting and a real-time CLI dashboard.
+- **[BLM4900-Tasks](https://github.com/ipc0mp/BLM4900-Tasks)** — My solutions to the tasks given by the lecturer of advanced network programming subject
+- **[BLM3120TermProject](https://github.com/ipc0mp/BLM3120TermProject)** - Information Retrieval and Search Engines Term Project
+
+**Contact:** ipc0mp@proton.me · [Blog](https://ipc0mp.github.io)
 
 <!--
 **ipc0mp/ipc0mp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
